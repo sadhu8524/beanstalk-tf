@@ -1,0 +1,12 @@
+variable "region" {}
+variable "app_name" {}
+variable "description" {}
+variable "s3_bucket_name" {}
+variable "version_label" {}
+variable "app_zip_key" {}
+variable "env_name" {}
+variable "solution_stack_name" {}
+variable "db_identifier" {}
+variable "db_name" {}
+variable "db_username" {}
+variable "db_password" {}
